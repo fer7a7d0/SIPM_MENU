@@ -6,9 +6,9 @@
   --paper-gradient: linear-gradient(140deg, #f8fafd 0%, #eef3fb 52%, #f4f8fd 100%);
   --paper-glow: rgba(186, 208, 240, 0.28);
   --card: #ffffff;
-  --header-surface: rgba(12, 28, 58, 0.8);
+  --header-surface: rgba(12, 28, 58, 0.55);
   --header-glaze: linear-gradient(180deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 46%);
-  --header-border: rgba(255, 255, 255, 0.14);
+  --header-border: rgba(255, 255, 255, 0.12);
   --header-solid: #0c1c3a;
   --header-title: #f4f7ff;
   --header-subtitle: #b9c8e4;
@@ -46,9 +46,9 @@
     --paper-gradient: linear-gradient(140deg, #0a1427 0%, #101d32 52%, #142640 100%);
     --paper-glow: rgba(79, 143, 230, 0.2);
     --card: rgba(10, 18, 35, 0.82);
-    --header-surface: rgba(12, 28, 58, 0.8);
+    --header-surface: rgba(12, 28, 58, 0.55);
     --header-glaze: linear-gradient(180deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 46%);
-    --header-border: rgba(255, 255, 255, 0.14);
+    --header-border: rgba(255, 255, 255, 0.12);
     --group: rgba(255, 255, 255, 0.07);
     --group-hover: rgba(255, 255, 255, 0.12);
     --item-surface: linear-gradient(145deg, rgba(26, 43, 67, 0.96), rgba(15, 27, 47, 0.96));
@@ -102,8 +102,8 @@ body {
   border: 1px solid var(--header-border);
   border-radius: var(--radius-lg);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), var(--shadow-header);
-  -webkit-backdrop-filter: blur(20px) saturate(140%);
-  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
 }
 
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
