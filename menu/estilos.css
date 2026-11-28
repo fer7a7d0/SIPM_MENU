@@ -6,10 +6,10 @@
   --paper-gradient: linear-gradient(140deg, #f8fafd 0%, #eef3fb 52%, #f4f8fd 100%);
   --paper-glow: rgba(186, 208, 240, 0.28);
   --card: #ffffff;
-  --header-surface: rgba(100, 160, 220, 0.12);
+  --header-surface: transparent;
   --header-glaze: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0) 46%);
   --header-border: rgba(255, 255, 255, 0.12);
-  --header-solid: rgba(100, 160, 220, 0.32);
+  --header-solid: transparent;
   --header-title: #f4f7ff;
   --header-subtitle: #b9c8e4;
   --group: #f8fafd;
@@ -46,7 +46,7 @@
     --paper-gradient: linear-gradient(140deg, #0a1427 0%, #101d32 52%, #142640 100%);
     --paper-glow: rgba(79, 143, 230, 0.2);
     --card: rgba(10, 18, 35, 0.82);
-    --header-surface: rgba(100, 160, 220, 0.12);
+    --header-surface: transparent;
     --header-glaze: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0) 46%);
     --header-border: rgba(255, 255, 255, 0.12);
     --group: rgba(255, 255, 255, 0.07);
