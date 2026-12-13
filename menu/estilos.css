@@ -90,7 +90,7 @@ body {
 .title { font: 600 clamp(14px, 2.5vw, 17px)/1.35 var(--font-title); white-space: nowrap; }
 .subtitle { margin-top: 4px; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
-.display-controls { display: flex; align-items: center; gap: 7px; }
+.display-controls { display: flex; flex-direction: column; align-items: center; gap: 7px; }
 .display-button {
   display: inline-flex;
   min-width: 42px;
